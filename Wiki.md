@@ -1,6 +1,3 @@
-Bien sûr ! Voici un exemple de page de garde pour votre wiki FabRice, avec une structure claire et liens vers les sections principales:
-
----
 
 ![FabRice Banner](https://github.com/carpuplay/FabRice/blob/main/media/banner.png)
 
@@ -62,7 +59,3 @@ Nous sommes ouverts aux contributions ! Si vous souhaitez contribuer à FabRice,
 ## Contact
 
 Si vous avez des questions ou des suggestions, n'hésitez pas à ouvrir un issue ou à nous contacter directement.
-
----
-
-Cette page de garde permet de donner une vue d'ensemble du projet, tout en fournissant des liens directs vers les différentes sections de votre wiki pour un accès facile aux informations détaillées.
