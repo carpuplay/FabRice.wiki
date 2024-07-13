@@ -37,7 +37,9 @@ FabRice est un projet open-source développé par une équipe d'étudiants de l'
   - Prérequis pour le développement.
   - Instructions détaillées pour la mise en place du projet.
 
-## Objectifs de la Phase 1
+## Phases de Développement
+
+### Phase 1 : Développement Initial
 
 - **Contrôle Manuel :** Développer un robot qui peut être contrôlé manuellement.
 - **Modularité :** Concevoir le robot pour qu'il puisse intégrer des modules d'amélioration à l'avenir.
@@ -45,6 +47,21 @@ FabRice est un projet open-source développé par une équipe d'étudiants de l'
 - **Motorisation :** Créer un système de motorisation efficace et adapté aux spécifications du projet.
 - **Châssis :** Développer un châssis conforme aux spécifications nécessaires pour le robot.
 - **Logiciel :** Développer le logiciel nécessaire pour le contrôle et la gestion du robot.
+
+### Phase 2 : Amélioration et Optimisation
+
+- **Capteurs Avancés :** Intégrer des capteurs supplémentaires comme des caméras et des capteurs de distance.
+- **Autonomie :** Développer des algorithmes pour rendre le robot autonome.
+- **Communication :** Améliorer les protocoles de communication entre les composants.
+- **Interface Utilisateur :** Créer une interface utilisateur pour contrôler et surveiller le robot.
+- **Optimisation Énergétique :** Améliorer la gestion de l'énergie pour une meilleure efficacité.
+
+### Phase 3 : Finalisation et Tests
+
+- **Tests Complets :** Effectuer des tests complets dans des environnements réels.
+- **Documentation :** Finaliser la documentation complète du projet.
+- **Révisions et Corrections :** Apporter des corrections et améliorations basées sur les tests et retours.
+- **Publication :** Préparer et publier les résultats finaux du projet.
 
 ## Contribuer
 
